@@ -5,7 +5,7 @@ This page will explain how the code works for this project.
 **code:**
 [`<meta charset="UTF-8">`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta)
 [`<meta name="viewport" content="width=device-width, initial-scale=1.0">`](https://www.w3schools.com/html/html_responsive.asp)
-[`<title>Test Scores App</title>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title)
+[`<title></title>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title)
 [`<link rel="stylesheet" href="style.css">`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link)
 [`<script src></script>`](https://www.w3schools.com/tags/att_script_src.asp)
 [`disabled`](https://www.w3schools.com/tags/att_input_disabled.asp)
